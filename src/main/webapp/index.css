@@ -1,0 +1,339 @@
+@charset "UTF-8";
+
+/* Basic reset for styling consistency */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff; /* Set the background to white */
+    color: #333;
+}
+
+header {
+    background-color: #8576FF; /* Adjust to match your specific blue */
+    padding: 1em 0; /* Top and bottom padding */
+}
+
+
+#navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px; /* Horizontal padding */
+}
+
+#siteTitle {
+    color: white;
+    font-size: 1.5em; /* Adjust to match your design requirements */
+    flex-grow: 1; /* Allows title to take up available space pushing nav-links to the right */
+}
+
+#navLinks {
+    display: flex;
+    justify-content: flex-end; /* Aligns links to the right */
+}
+
+#navLinks a {
+    color: white;
+    text-decoration: none;
+    margin-left: 10px; /* Adds space to the left of each link */
+}
+
+
+main {
+	display: flex;
+	flex-direction: column;
+    text-align: center; /* Center-aligns the content */
+    align-items: center;
+    justify-content: center; /* Center children vertically */
+    padding: 50px 0; /* Adds padding above and below the main content */
+}
+
+/* Styles for the search bar header */
+h1 {
+    color: black;
+    margin-bottom: 1em; /* Adds spacing below the title */
+    font-weight: normal;
+}
+
+#search {
+	text-align: center;
+    display: flex; 
+    width: 30%; 
+    justify-content: center; /* Center the search bar and button */
+    
+}
+
+#stockDetails {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    text-align: left;
+}
+
+
+.detailsContainer {
+    text-align: left;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.trade-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Aligns items to the left */
+
+}
+
+.QuantSection {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start; /* Aligns children to the start (left) */
+}
+
+
+.stockSummary {
+	font-weight: bold;
+	
+}
+
+
+#priceDetails {
+	text-align: right;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.stock-details-container {
+    /* Styles for the left side container */
+    text-align: left;
+    flex: 1;
+}
+
+
+.change-percent-red {
+	display: flex;
+  	flex-direction: row;
+  	justify-content: flex-start;
+  	color: red;
+	
+}
+
+.change-percent-green{
+	display: flex;
+  	flex-direction: row;
+  	justify-content: flex-start;
+  	color: green;
+	
+}
+
+.price-change-container-red {
+    /* Styles for the right side container */
+    text-align: right; /* Align content to the right */
+	color: red;
+}
+
+.price-change-container-green {
+    /* Styles for the right side container */
+    text-align: right; /* Align content to the right */
+	color: green;
+}
+
+
+.price-details-container-red {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* Align to the right */
+  color: red;
+}
+
+
+.price-details-container-green {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* Align to the right */
+  color: green;
+}
+
+
+.price-detail-row {
+	margin-bottom: 5px; /* Space between rows */
+	font-size: 20px;
+	font-weight: bold;
+	
+}
+
+.price-detail-row2 {
+	font-weight: bold;
+	font-size: 15px;
+}
+
+.price-detail-row3 {
+	font-size: 10x;
+}
+
+
+
+
+.red {
+  color: red;
+}
+
+.green {
+  color: green;
+}
+
+
+
+.price-change .fa-caret-up {
+  color: green; /* Or the color representing an increase */
+}
+
+.price-change .fa-caret-down {
+  color: red; /* Or the color representing a decrease */
+}
+
+.lastPrice {
+	font-weight: bold;
+}
+
+
+
+.buttonSection{
+	color:green;
+}
+
+#quantity-text{
+	width: 50px;
+	height: 30px;
+	text-align: left;
+}
+
+#buyButton {
+	
+    padding: 5px 20px; /* Larger padding for a wider button */
+    background-color: #008000; /* Bootstrap green */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    
+}
+
+#buyButton:hover {
+    background-color: darkgreen;
+}
+
+#loggedInSection {
+	text-align: left;
+}
+
+.logged-in-top{
+	font-size: 16px; /* Larger font size for the ticker */
+    text-align: left; /* If you want to center it */
+    margin-bottom: 0.5em;
+	
+}
+.logged-in-bottom {
+	text-align: center;
+	margin-bottom: 2em;
+}
+
+
+#stockSearch {
+	height: 30px;
+    padding: 5px;
+    border: 2px solid #8576FF; /* Border color to match the theme */
+    border-top-left-radius: 5px; /* Rounded corners on the left side of the input */
+    border-bottom-left-radius: 5px; /* Same as above */
+    width: calc(100% - 50px);
+    margin-right: 5px;
+    margin-bottom: 2em;
+}
+
+#searchButton {
+	height: 30px;
+    padding: 5px 5px; /* Adds padding within the button */
+    border: 2px solid #8576FF;
+    background-color: #8576FF;
+    color: white; /* Text color for the button */
+    border-top-right-radius: 5px; /* Rounded corner on the top right of the button */
+    border-bottom-right-radius: 5px; /* Rounded corner on the bottom right of the button */
+    cursor: pointer; /* Changes the mouse cursor to a pointer */
+}
+
+#searchButton:hover {
+    background-color: #2E5AB3; /* A darker blue for the hover state */
+}
+
+#searchResults {
+    width: 80%;
+    margin: 0;
+    padding: 0;
+    /* Other styles... */
+}
+
+.stock-info {
+    margin-top: 1em; /* Adjust the amount of space as needed */
+    margin-bottom: 1em;
+}
+
+
+
+.ticker-info {
+    font-size: 16px; /* Larger font size for the ticker */
+    text-align: center; /* If you want to center it */
+    margin-bottom: 0.5em;
+}
+
+.first-info {
+	 /*margin-top: 1em; /* Adjust the amount of space as needed */
+    margin-bottom: 1em;
+}
+
+
+.company-info {
+	text-align: left;
+}
+
+
+/* Media query for responsive adjustments */
+@media (max-width: 768px) {
+    #search-container {
+        width: 70%; /* Increase width for smaller screens */
+    }
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

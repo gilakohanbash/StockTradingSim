@@ -1,0 +1,245 @@
+/* Basic reset for styling consistency */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff; /* Set the background to white */
+    color: #333;
+}
+
+header {
+    background-color: #8576FF; /* Adjust to match your specific blue */
+    padding: 1em 0; /* Top and bottom padding */
+}
+
+
+#navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px; /* Horizontal padding */
+}
+
+#siteTitle {
+    color: white;
+    font-size: 1.5em; /* Adjust to match your design requirements */
+    flex-grow: 1; /* Allows title to take up available space pushing nav-links to the right */
+}
+
+#navLinks {
+    display: flex;
+    justify-content: flex-end; /* Aligns links to the right */
+}
+
+#navLinks a {
+    color: white;
+    text-decoration: none;
+    margin-left: 10px; /* Adds space to the left of each link */
+}
+#main-container {
+    width: 80%;
+    margin: 2em auto;
+    background: #fff;
+    padding: 20px;
+
+}
+
+#portfolio-info h2 {
+    padding-bottom: 10px;
+}
+
+.balance-info {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.stock-item {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.stock-container {
+	background-color: red;
+	width: 80%;
+	margin: auto;
+}
+
+.stock-item h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.stock-info p {
+    margin-bottom: 5px;
+}
+
+.stock-transaction {
+    margin-top: 10px;
+}
+
+.stock-transaction input,
+.stock-transaction button {
+    padding: 10px;
+    margin-right: 10px;
+}
+#user-financials {
+    /* Style for the cash balance and total account value section */
+    margin-bottom: 20px;
+}
+
+.stock-card {
+    background-color: #f2f2f2;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    /* Any additional styling */
+}
+
+.portfolio-table {
+    /* Style for the portfolio table */
+    width: 100%;
+    border-spacing: 3px;
+    background-color: white;
+}
+
+.portfolio-table th {
+    /* Style for the table header and cells */
+    padding: 8px;
+    text-align: left;
+    background-color: #f2f2f2;
+    border-bottom: 0.5px solid #000;
+    border-color: #f2f2f2;
+}
+
+.portfolio-table td {
+  padding: 8px; /* Add padding inside the cells */
+  text-align: left; /* Align text to the left */
+  vertical-align: top; /* Align content to the top of the cell */
+  
+}
+
+.portfolio-table-B {
+    /* Style for the portfolio table */
+    width: 100%;
+    border-spacing: 3px;
+    background-color: #f2f2f2;
+}
+
+
+
+.stock-row1 {
+	width: 20px;
+	color: black;
+	text-align: center;
+    border-style : hidden!important;
+    background-color: white;
+}
+
+.stock-row2 {
+	color: black;
+	text-align: center;
+    border-style : hidden!important;
+    background-color: white;
+}
+
+.stock-row3 {
+	color: black;
+	text-align: center;
+    border-style : hidden!important;
+    background-color: white;
+}
+
+.stock-row4 {
+	color: black;
+	text-align: center;
+    border-style : hidden!important;
+    background-color: #f2f2f2;
+    
+}
+
+.trade-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  vertical-align: top;
+  background-color: #f2f2f2;
+  border-color: #f2f2f2;
+
+}
+
+.quant-row {
+	border-style : hidden!important;
+	text-align: center;
+	background-color: #f2f2f2;
+	
+}
+
+.buy-sell-row {
+	border-style : hidden!important;
+	text-align: center;
+	background-color: #f2f2f2;
+}
+
+.submit-row {
+	border-style : hidden!important;
+	text-align: center;
+	background-color: #f2f2f2;
+}
+
+.QuantSection {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center; /* Aligns children to the start (left) */
+  color: #f2f2f2;
+  border-style : hidden!important;
+  align-items: center;
+}
+
+
+.quantity-text{
+	width: 50px!important;
+	height: 25px;
+	text-align: left;
+	border-color: black;
+	
+}
+
+.submit-button{
+	border-color: black;
+	width: 100px;
+	height: 30px;
+	background-color: #f2f2f2;
+  	align-items: center!important;
+  	justify-content: center!important; 
+
+}
+
+.price-detail-green .fa-caret-up {
+  color: green; /* Or the color representing an increase */
+}
+
+.price-detail-red .fa-caret-down {
+  color: red; /* Or the color representing a decrease */
+}
+
+.stock-change-positive {
+    color: green;
+}
+
+.stock-change-negative {
+    color: red;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.8em;
+    background: #ddd;
+}
